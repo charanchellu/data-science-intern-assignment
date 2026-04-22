@@ -4,7 +4,7 @@ Candidate: [Karya charan chellu]
 
 Objective: Analyze the relationship between Bitcoin Market Sentiment (Fear/Greed) and trader behavior/performance on the Hyperliquid exchange .
 
-🚀 Technical Methodology
+Technical Methodology
 To ensure high-performance data handling (representative of HFT standards), this project utilizes:
 
 Polars (Lazy Execution): Used for all ETL processes to optimize memory usage and execution speed when handling large execution logs.
@@ -14,7 +14,7 @@ Apache Parquet: The final merged dataset was stored in Parquet format to ensure 
 
 Temporal Alignment: Trader execution timestamps (ms) were standardized to a daily grain and left-joined with the Fear/Greed index.
 
-📊 Key Metrics Engineered
+Key Metrics Engineered
 The following metrics were calculated per account per day :
 
 Daily PnL: Total realized profit/loss per account.
@@ -27,7 +27,7 @@ Trade Frequency: Total number of trades executed daily.
 
 Long/Short Ratio: Proportion of BUY vs. SELL orders to identify directional bias.
 
-📈 Insights & Evidence
+Insights & Evidence
 1. Sentiment-Driven Performance Decay
 
 Analysis shows that Win Rates tend to decline during periods of "Extreme Greed." Traders often chase momentum at the top of market cycles, leading to higher drawdowns when the trend reverses.
@@ -47,7 +47,7 @@ High-Frequency Degens: Extremely high trade counts with high leverage sensitivit
 
 Retail Momentum Chasers: Low-to-medium size traders who exhibit the highest long_ratio during "Greed" regimes.
 
-💡 Actionable Strategy Recommendations
+Actionable Strategy Recommendations
 Rule 1: The "Greed Volatility Filter"
 
 Action: Reduce maximum allowable position size by 30–50% for high-frequency segments when the Sentiment Index exceeds 75 .
@@ -60,7 +60,7 @@ Action: Implement frequency limits during "Extreme Fear" for retail segments to 
 
 Reasoning: High frequency in Fear regimes for non-professional accounts is strongly correlated with rapid PnL decay.
 
-🛠️ Setup & Reproducibility
+Setup & Reproducibility
 Ensure Python 3.10+ is installed.
 
 Install dependencies: pip install polars pandas matplotlib seaborn.
